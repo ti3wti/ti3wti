@@ -6,10 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="#english">English</a> · <a href="#español">Español</a>
+  <a href="#user-content-english">English</a> · <a href="#user-content-espanol">Español</a>
 </p>
 
 ---
+
+<a id="english"></a>
 
 ## English
 
@@ -47,6 +49,8 @@ I'm a professor at the **School of Electronics Engineering (Escuela de Ingenier�
 | [MicCasco](https://github.com/ti3wti/MicCasco) | Android app (Kotlin) that connects the audio of an Ejeas Q8 helmet intercom. |
 
 ---
+
+<a id="espanol"></a>
 
 ## Español
 
